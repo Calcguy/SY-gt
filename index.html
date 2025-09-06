@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <title>Old Windows Style</title>
+  <style>
+    body {
+      background: url("bliss.jpg") no-repeat center center fixed;
+      background-size: cover;
+      font-family: sans-serif;
+    }
+    .window {
+      width: 400px;
+      height: 400px;
+      background: #ddd;
+      border: 2px solid #555;
+      margin: 100px auto;
+      padding: 20px;
+    }
+    .topbar {
+      background: #0055aa;
+      color: white;
+      padding: 5px;
+    }
+    .folder {
+      display: inline-block;
+      margin: 20px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .folder img { width: 64px; height: 64px; }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="topbar">My Computer</div>
+    <div>
+      <a href="abel.html" class="folder">
+        <img src="folder.png" alt="Abel"/>
+        <div>Abel</div>
+      </a>
+      <a href="bossa.html" class="folder">
+        <img src="folder.png" alt="Bossa"/>
+        <div>Bossa</div>
+      </a>
+      <a href="carl.html" class="folder">
+        <img src="folder.png" alt="Carl"/>
+        <div>Carl</div>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
